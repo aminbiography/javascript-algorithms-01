@@ -12,11 +12,13 @@ A collection of beginner-friendly JavaScript algorithm examples for practicing p
 
 Download the JavaScript source files directly from the GitHub Release.
 
+**Free educational resource by Mohammad Aminul Islam.**
+
 **Latest Release:** [Version 1.0.0](https://github.com/aminbiography/javascript-algorithms-01/releases/tag/v1)
 
 | Description | Download |
 |---|---|
-| JavaScript Fundamentals | [Download](https://github.com/aminbiography/javascript-algorithms-01/releases/download/v1/js-c-1.js) |
+| JavaScript Algorithms | [Download](https://github.com/aminbiography/javascript-algorithms-01/releases/download/v1/js-c-1.js) |
 | JavaScript Algorithms and Practice | [Download](https://github.com/aminbiography/javascript-algorithms-01/releases/download/v1/jsp.js) |
 
 **Complete Source Code:** [Download ZIP](https://github.com/aminbiography/javascript-algorithms-01/archive/refs/tags/v1.zip)
