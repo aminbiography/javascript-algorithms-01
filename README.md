@@ -1,4 +1,9 @@
-<h1 align="center">aminbiograph | Repository No. 02</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-02-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 02">
+  <img src="https://img.shields.io/badge/Development-HTML5%20%26%20Vanilla%20CSS3-purple?style=for-the-badge" alt="HTML5 & Vanilla CSS3 Development">
+</p>
+
+---
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png" alt="JavaScript Logo" width="100">
