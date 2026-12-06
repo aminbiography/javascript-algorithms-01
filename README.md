@@ -1,7 +1,7 @@
 <h1 align="center">aminbiograph | Repository No. 02</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/aminbiography/javascript-algorithms-practice-01/refs/heads/main/JavaScript.png" alt="JavaScript Logo" width="100">
+  <img src="https://raw.githubusercontent.com/aminbiography/javascript-node-js-algorithms/refs/heads/main/JavaScript.png" alt="JavaScript Logo" width="100">
 </p>    
 
 # JavaScript Algorithms
