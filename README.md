@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-02-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 02">
-  <img src="https://img.shields.io/badge/Development-HTML5%20%26%20Vanilla%20CSS3-purple?style=for-the-badge" alt="HTML5 & Vanilla CSS3 Development">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-02-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 02">
+  <img src="https://img.shields.io/badge/Development-HTML5%20%26%20Vanilla%20CSS3-purple?style=for-the-badge&labelColor=green" alt="HTML5 & Vanilla CSS3 Development">
 </p>
 
 ---
